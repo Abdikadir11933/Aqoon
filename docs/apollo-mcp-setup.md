@@ -21,7 +21,10 @@ When you start Claude Code in this repository, it will detect the project-scoped
 
 ## Authentication
 
-Apollo's MCP server uses OAuth. After the server is loaded:
+Apollo's MCP server uses OAuth — no API keys or secrets are stored in this
+repository, and none are needed in `.mcp.json`. Claude Code discovers the
+OAuth requirement automatically on first connect and walks you through the
+browser login. After the server is loaded:
 
 1. Run `/mcp` inside Claude Code.
 2. Select **apollo** from the list.
